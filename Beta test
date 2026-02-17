@@ -44,7 +44,7 @@ Tab:AddButton({
 Tab:AddButton({
     Title = "Get Key 🔗",
     Callback = function()
-        setclipboard("https://link-target.net/3072912/jyS9iklsa7dQ)
+        setclipboard("https://link-target.net/3072912/jyS9iklsa7dQ")
         Fluent:Notify({Title = "Copied", Content = "Key link copied to clipboard!", Duration = 3})
     end
 })
